@@ -26,5 +26,19 @@
   "id": "mx4iqklz39g6e",
   "ex": [],
   "autor": "Joan Ramon"
+ },
+ {
+  "titulo": "Palau de la Musica",
+  "coment": "",
+  "lugar": "",
+  "ini": "2027-03-30",
+  "fi": "2027-03-30",
+  "hIni": "00:00",
+  "hFi": "23:59",
+  "dia": true,
+  "rep": null,
+  "id": "mx4isif8aovkt",
+  "ex": [],
+  "autor": "Joan Ramon"
  }
 ]
