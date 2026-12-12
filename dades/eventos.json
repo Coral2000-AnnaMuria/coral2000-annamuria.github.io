@@ -43,7 +43,8 @@
     1
    ],
    "fin": {
-    "t": "nunca"
+    "t": "fecha",
+    "fecha": "2027-08-09"
    }
   },
   "id": "mxkptxl84gkl8",
