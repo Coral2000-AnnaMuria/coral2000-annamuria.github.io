@@ -26,5 +26,28 @@
   "id": "mx4isif8aovkt",
   "ex": [],
   "autor": "Joan Ramon"
+ },
+ {
+  "titulo": "Clase",
+  "coment": "",
+  "lugar": "",
+  "ini": "2027-01-12",
+  "fi": "2027-01-12",
+  "hIni": "09:30",
+  "hFi": "11:00",
+  "dia": false,
+  "rep": {
+   "f": "w",
+   "n": 1,
+   "dias": [
+    1
+   ],
+   "fin": {
+    "t": "nunca"
+   }
+  },
+  "id": "mxkptxl84gkl8",
+  "ex": [],
+  "autor": "Joan Ramon"
  }
 ]
